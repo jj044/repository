@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    :root{
+  --bg:#0b1f1a;
+  --card:#142822;
+  --accent:#4ade80;
+  --muted:#a3b3ad;
+  --glass: rgba(255,255,255,0.05);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;
+  color:#e6eef6;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+
+  background-image: url("green.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    }
+    .wrap{width:100%;max-width:980px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.7);backdrop-filter:blur(6px)}
+    header{display:flex;gap:24px;align-items:center}
+    .avatar{width:140px;height:140px;border-radius:12px;overflow:hidden;flex:0 0 140px;border:2px solid rgba(255,255,255,0.06);background:var(--glass);display:flex;align-items:center;justify-content:center}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .title{flex:1}
+    h1{margin:0;font-size:26px;letter-spacing:0.4px}
+    .meta{color:var(--muted);margin-top:6px}
+    .tag{display:inline-block;padding:6px 10px;background:linear-gradient(90deg, rgba(110,231,183,0.12), rgba(110,231,183,0.06));border-radius:999px;color:var(--accent);font-weight:600;margin-top:10px}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:22px}
+    .section{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .section h2{margin:0 0 8px 0;font-size:16px}
+    .bio p{margin:0;color:#dce9f6;line-height:1.6}
+    .interests ul{margin:8px 0 0 18px;color:var(--muted)}
+    .right .card-mini{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03);margin-bottom:12px}
+    .skills{display:flex;gap:8px;flex-wrap:wrap}
+    .skill{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);color:var(--muted);font-size:13px}
+    .contact a{display:inline-block;margin-right:10px;color:var(--accent);text-decoration:none}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){main{grid-template-columns:1fr;}.avatar{width:112px;height:112px;flex:0 0 112px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="avatar">
+          
+          <img src="ME.jpg" alt="Profile">
+
+        </div>
+        <div class="title">
+          <h1>ชื่อ โจนาธาน แมคกราช (รหัสนักศึกษา: 67319010044)</h1>
+          <div class="meta">สาขาวิชา / คณะ IT เมืองลำปาง, ประเทศไทย</div>
+          <div class="tag">นักศึกษา / นักออกแบบ | ผู้เรียนรู้ตลอดชีวิต</div>
+        </div>
+      </header>
+
+      <main>
+        <div class="section bio">
+          <h2>ประวัติสั้น ๆ</h2>
+          <p>
+            เกิดวันที่ 21 กรกฎาคม 2547 อายุ 21 ปี สูง 183 ซม. หนัก 89 กก. ที่อยู่ 393 หมู่ 2 ต.นาแก้ว อ.เกาะคา จ.ลำปาง ศึกษา วท.เทคโนโลยีลำปาง 
+สาขาเทคโนโลยีสารสนเทศ มีความสนใจเรื่องการออกแบบ UX/UI เพื่อพัฒนาทักษะและความรู้ในด้านนี้ ในอนาคตอยากทำงานในสายงานนี้ และทำโปรเจกต์ร่วม เชื่อมกับการออกแบบแอปเพื่อการศึกษา
+          </p>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <h2>ความสนใจ</h2>
+          <div class="interests">
+            <ul>
+              <li>ออกแบบเว็บไซต์และประสบการณ์ผู้ใช้ (UX/UI)</li>
+              <li>การพัฒนาเว็บด้วย HTML/CSS/JavaScript</li>
+              <li>งานกราฟิกและภาพประกอบ</li>
+              <li>การเรียนรู้ด้วยเครื่องและการวิเคราะห์ข้อมูล (สนใจศึกษาเพิ่มเติม)</li>
+            </ul>
+          </div>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+          <h2>โครงการ / ผลงานเด่น</h2>
+          <p style="color:var(--muted)">ยังไม่มีโครงการ</p>
+        </div>
+
+        <aside class="right">
+          <div class="card-mini section">
+            <h2>ทักษะ</h2>
+            <div class="skills">
+              <span class="skill">HTML</span>
+              <span class="skill">CSS</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">Figma</span>
+              <span class="skill">Git</span>
+            </div>
+          </div>
+
+          <div class="card-mini section contact">
+            <h2>ติดต่อ</h2>
+            <p class="meta" style="margin:6px 0">อีเมล: jonathanjame047@gmail.com</p>
+            <p style="margin:6px 0">โทร: 098-359-5497</p>
+            <div style="margin-top:8px">
+              <a href="#">LinkedIn</a>
+              <a href="#">GitHub</a>
+            </div>
+          </div>
+
+          <div class="card-mini section">
+            <h2>ดาวน์โหลด</h2>
+            <p style="color:var(--muted);margin:8px 0">ดาวน์โหลดประวัติย่อ (PDF) หรือไฟล์ผลงานได้จากที่นี่</p>
+            <div style="display:flex;gap:8px">
+              <a href="#" style="padding:8px 10px;border-radius:8px;background:rgba(110,231,183,0.08);color:var(--accent);text-decoration:none;font-weight:600">Resume</a>
+              <a href="#" style="padding:8px 10px;border-radius:8px;background:rgba(255,255,255,0.03);color:var(--muted);text-decoration:none">Portfolio</a>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        © <span id="year"></span> ชื่อ โจนาธาน แมคกราช • อีเมล: jonathanjame047@gmail.com    
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
